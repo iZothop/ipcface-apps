@@ -5,11 +5,17 @@
 
 ## Скачивание и установка
 
-1. Откройте [последний релиз](https://github.com/iZothop/ipcface-apps/releases/latest).
-2. В разделе **Assets** скачайте нужный файл `.apk`.
-3. Откройте скачанный файл на телефоне и установите приложение. Если Android попросит, разрешите установку из этого источника.
+1. Скачайте нужное приложение или откройте [страницу загрузки](https://ipcface-guest-pass.intems-relay.workers.dev/dl).
+2. Откройте скачанный файл на телефоне и установите приложение. Если Android попросит, разрешите установку из этого источника.
 
 Требуется Android 8.0 или новее.
 
-- [Прямая ссылка: IPCFace Гость 1.0.0](https://github.com/iZothop/ipcface-apps/releases/download/android-1.0.0/IPCFace-Guest-1.0.0.apk)
-- [Прямая ссылка: IPCFace Охрана 1.0.0](https://github.com/iZothop/ipcface-apps/releases/download/android-1.0.0/IPCFace-Guard-1.0.0.apk)
+Скачать с сервера Cloudflare:
+
+- [IPCFace Гость](https://ipcface-guest-pass.intems-relay.workers.dev/dl/guest.apk)
+- [IPCFace Охрана](https://ipcface-guest-pass.intems-relay.workers.dev/dl/guard.apk)
+
+Файлы на GitHub:
+
+- [IPCFace Гость 1.0.1](https://github.com/iZothop/ipcface-apps/releases/download/android-1.0.1/IPCFace-Guest-1.0.1.apk)
+- [IPCFace Охрана 1.0.1](https://github.com/iZothop/ipcface-apps/releases/download/android-1.0.1/IPCFace-Guard-1.0.1.apk)
